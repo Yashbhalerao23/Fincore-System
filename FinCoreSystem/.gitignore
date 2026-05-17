@@ -1,0 +1,59 @@
+# Standard Spring Boot .gitignore
+
+# Compiled class file
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven #
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# Maven wrapper should be uploaded except the jar usually,
+# but in most fintech projects we INCLUDE the jar for easy setup.
+# So we comment out the exclusion or add an exception.
+# .mvn/wrapper/maven-wrapper.jar
+
+# IDE Specific #
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+.springBeans
+.sts4-cache
+
+# OS Specific #
+.DS_Store
+Thumbs.db
+
+# Environment Secrets (Very Important) #
+.env
+.env.local
+application-local.properties
